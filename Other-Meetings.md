@@ -1,4 +1,4 @@
-# September 17th, 2024
+# Assignment 2 Discussion
            Endri Islami: 
            Sapana Pandey:
            Nawal Ragih:
