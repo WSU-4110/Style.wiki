@@ -7,6 +7,8 @@
 All team members actively participated in the website planning. Our discussion focused on defining the key goals and features to be implemented, including security measures, increasing artist exposure, scheduling capabilities, feed integration, and categorization. We also developed a timeline to guide the implementation process. Lastly, we discussed our Techstalk (JavaScript, HTML, CSS, PHP, Python, AWS, for the database was left undecided).
 
 ## Issue: ##
+We encountered issues with what database tool would be better for us to work with. We also had some difficulty with features on their difficulty of implementation. 
+
 
 
 # September 10th, 2024
