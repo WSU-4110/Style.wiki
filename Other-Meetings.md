@@ -11,6 +11,7 @@ We discussed our non-functional and functional issues. In addition, we categoriz
 ##### September 09/24/2024
 ### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
+The whole team planned.....
 
 
 ## Sprint 1
