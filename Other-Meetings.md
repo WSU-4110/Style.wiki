@@ -1,4 +1,5 @@
 # Assignment 2 Meeting
+##### September 09/17/2024
 
 ### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
@@ -7,7 +8,7 @@ We discussed our non-functional and functional issues. In addition, we categoriz
 ---
 
 # Assignment 3 Meetings
-##### September 24/09/2024
+##### September 09/24/2024
 ### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
 
