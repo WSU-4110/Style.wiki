@@ -1,16 +1,18 @@
 # Assignment 2 Discussion
-           
-           Endri Islami
-           Sapana Pandey: 
-           Nawal Ragih:
-           Billy Shuwayhat:
-           Ragad Alhaddi:
 
-           We discussed our Non-functional and Functional issues. In addition, we categorized which functions 
-           would fall under which stakeholders and their importance ranked. We also discussed the features implementation of dealing with the 
-           security infrastructure, and algorithm construction.
+**Team Members:**
+- Endri Islami
+- Sapana Pandey
+- Nawal Ragih
+- Billy Shuwayhat
+- Ragad Alhaddi
 
-# Assingment 3 Discussion
-# Sprint 1
-# Sprint 2
-# Sprint 3
+We discussed our non-functional and functional issues. In addition, we categorized which functions would fall under which stakeholders and ranked their importance. We also discussed the implementation of features related to security infrastructure and algorithm construction.
+
+---
+
+# Assignment 3 Discussion
+
+## Sprint 1
+## Sprint 2
+## Sprint 3
