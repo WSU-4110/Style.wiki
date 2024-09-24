@@ -6,7 +6,7 @@
            Billy Shuwayhat:
            Ragad Alhaddi:
 
-           This was our first scrum meeting. We discussed our Non-functional and Functional issues. In addition, we categorized which functions 
+           We discussed our Non-functional and Functional issues. In addition, we categorized which functions 
            would fall under which stakeholders and their importance ranked. We also discussed the features implementation of dealing with the 
            security infrastructure, and algorithm construction.
 
