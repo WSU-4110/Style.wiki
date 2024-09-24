@@ -1,4 +1,4 @@
-# Assignment 2 Discussion
+# Assignment 2 Meeting
 
 ### Team Members:
 - Endri Islami
@@ -11,7 +11,15 @@ We discussed our non-functional and functional issues. In addition, we categoriz
 
 ---
 
-# Assignment 3 Discussion
+# Assignment 3 Meetings
+
+### Team Members:
+- Endri Islami
+- Sapana Pandey
+- Nawal Ragih
+- Billy Shuwayhat
+- Ragad Alhaddi
+
 
 ## Sprint 1
 ## Sprint 2
