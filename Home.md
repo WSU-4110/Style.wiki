@@ -1,6 +1,6 @@
 Welcome to the Style Wiki!
 
-[Daily Standup Meetings](https://github.com/WSU-4110/Style/wiki/Secondary-Meetings)
+[Daily Standup Meetings](https://github.com/WSU-4110/Style/wiki/Daily-Standup-Meetings)
 
 [Other Meetings](https://github.com/WSU-4110/Style/wiki/Other-Meetings)
 
