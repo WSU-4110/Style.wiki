@@ -1,6 +1,6 @@
 # Assignment 2 Discussion
 
-###Team Members:
+### Team Members:
 - Endri Islami
 - Sapana Pandey
 - Nawal Ragih
