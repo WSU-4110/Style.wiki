@@ -8,12 +8,7 @@ We discussed our non-functional and functional issues. In addition, we categoriz
 
 # Assignment 3 Meetings
 
-### Team Members:
-- Endri Islami
-- Sapana Pandey
-- Nawal Ragih
-- Billy Shuwayhat
-- Ragad Alhaddi
+### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
 
 ## Sprint 1
