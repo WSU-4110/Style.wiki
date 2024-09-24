@@ -19,12 +19,3 @@ We encountered issues with what database tool would be better for us to work wit
 During this meeting, we focused on planning the presentation for our project. We outlined our individual roles and responsibilities within the team. We also discussed the current solution we are aiming to improve, highlighting its limitations. Additionally, we shared snippets of potential website designs to better visualize our goals. A key part of the discussion involved defining our target audience, which includes both artists and customers.
 
 ## Issue: ##
-
-
-# September 24th, 2024
-
-### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
-
-## Discussion: ##
-
-## Issue: ##
