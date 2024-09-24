@@ -9,5 +9,13 @@ All team members actively participated in the website planning. Our discussion f
 
 # September 17th, 2024
 
+### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+
+## Discussion: ##
+
 
 # September 24th, 2024
+
+### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+
+## Discussion: ##
