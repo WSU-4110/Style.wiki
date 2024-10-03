@@ -26,7 +26,7 @@ During this meeting, we focused on planning the presentation for our project. We
 ###  Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
 ## Discussion: ##
-Team Worked on the scheduler and discussed plans for Sprint 2.
+Team talked amongst ourselves and determined clearer roles for the rest of the project. We also worked on the scheduler and discussed plans for Sprint 2.
 
 ## Issue: ##
 Had some trouble combining some features.
