@@ -1,5 +1,5 @@
 # Sprint 1
-## Goals - 
+## Goals:
 * Account creation and login
 * Landing page
 * Portfolio page
@@ -7,7 +7,7 @@
 * Password reset
 
 # Sprint 2
-## Goals -
+## Goals:
 * Firebase and google auth
 * Homepage
 * User profile and appointment page
