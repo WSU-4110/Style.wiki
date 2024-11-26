@@ -1,6 +1,7 @@
 # September 5th, 2024
 
-### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+### Team Members - ### 
+Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
 ## Discussion: ##
 
