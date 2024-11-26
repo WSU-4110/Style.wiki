@@ -11,7 +11,7 @@ We discussed our non-functional and functional issues. In addition, we categoriz
 ##### September 24, 2024
 ### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-The whole team planned.....
+The entire team defined their roles within the project, focused on initializing the framework and starting the frontend and backend development. 
 
 ##### September 26, 2024 and September 29, 2024
 ### Team Members - Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
