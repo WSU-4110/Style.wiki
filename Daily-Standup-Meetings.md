@@ -3,7 +3,7 @@
 ## Attendees: ## 
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/tasks: ##
+## Discussions: ##
 
 All team members actively participated in the website planning. Our discussion focused on defining the key goals and features to be implemented, including security measures, increasing artist exposure, scheduling capabilities, feed integration, and categorization. We also developed a timeline to guide the implementation process. Lastly, we discussed our Techstalk (JavaScript, HTML, CSS, PHP, Python Django, AWS, for the database was left undecided).
 
@@ -11,20 +11,15 @@ All team members actively participated in the website planning. Our discussion f
 We encountered issues with what database tool would be better for us to work with. We also had some difficulty with features on their difficulty of implementation. 
 
 
-
-
-
 # September 10th, 2024
 
 ## Attendees: ##
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/tasks: ##
+## Discussions: ##
 During this meeting, we focused on planning the presentation for our project. We outlined our individual roles and responsibilities within the team. We also discussed the current solution we are aiming to improve, highlighting its limitations. Additionally, we shared snippets of potential website designs to better visualize our goals. A key part of the discussion involved defining our target audience, which includes both artists and customers.
 
 ## Issue: ##
-
-
 
 
 # September 27th, 2024
@@ -50,7 +45,7 @@ Connecting password reset to frontend
 ##  Attendees: ## 
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/tasks: ##
+## Discussions: ##
 Team talked amongst ourselves and determined clearer roles for the rest of the project. We also worked on the scheduler and discussed plans for Sprint 2.
 
 ## Issue: ##
@@ -80,7 +75,7 @@ Google authentication not working with Firebase
 ##  Attendees: ## 
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/Tasks: ## 
+## Discussions: ## 
 Everyone updating on their work of the week and recent findings 
 
 
@@ -106,7 +101,7 @@ Django not allowing searching component to be merged
 ##  Attendees: ## 
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/Tasks: ## 
+## Discussions: ## 
 Everyone updating on their work of the week and recent findings
 
 
@@ -162,7 +157,7 @@ Endri Islami - Marking availability on calendar
 ##  Attendees: ## 
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/Tasks: ## 
+## Discussions: ## 
 Everyone updating on their work of the week and recent findings
 
 
@@ -202,7 +197,7 @@ Endri Islami - Helping with saving API endpoints
 ##  Attendees: ## 
 Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
 
-## Discussion/Tasks: ## 
+## Discussions: ## 
 Everyone updating on their work of the week and recent findings
 
 
