@@ -75,6 +75,15 @@ Endri Islami - Creating artist portfolio
 Google authentication not working with Firebase
 
 
+# October 13th, 2024
+
+##  Attendees: ## 
+Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+
+## Discussion/Tasks: ## 
+Everyone updating on their work of the week and recent findings 
+
+
 # October 16th, 2024
 
 ##  Attendees: ## 
@@ -90,6 +99,15 @@ Endri Islami - Fixing UI of artist portfolio
 ## Issue: ##
 Saving completed on backend but needs component on frontend to work  
 Django not allowing searching component to be merged
+
+
+# October 19th, 2024
+
+##  Attendees: ## 
+Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+
+## Discussion/Tasks: ## 
+Everyone updating on their work of the week and recent findings
 
 
 # October 22nd, 2024
@@ -139,6 +157,14 @@ Endri Islami - Marking availability on calendar
 ## Issue: ##
 
 
+# November 9th, 2024
+
+##  Attendees: ## 
+Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+
+## Discussion/Tasks: ## 
+Everyone updating on their work of the week and recent findings
+
 
 # November 14th, 2024
 
@@ -170,6 +196,14 @@ Endri Islami - Helping with saving API endpoints
 
 ## Issue: ##
 
+
+# November 22nd, 2024
+
+##  Attendees: ## 
+Endri Islami, Sapana Pandey, Nawal Ragih, Billy Shuwayhat, Ragad Alhaddi
+
+## Discussion/Tasks: ## 
+Everyone updating on their work of the week and recent findings
 
 
 # November 25th, 2024
