@@ -19,3 +19,9 @@
 * Help page
 
 # Sprint 3
+## Goals:
+* Google maps
+* Google map reviews
+* Favorite and report artist
+* Delete portfolio and profile
+* UI updates
