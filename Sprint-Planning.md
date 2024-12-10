@@ -7,6 +7,13 @@
 * Navigation bar
 * Password reset
 
+## Roles:
+* Endri Islami - Landing page, portfolio page
+* Sapana Pandey - Password Reset
+* Nawal Ragih - Account creation/login backend
+* Billy Shuwayhat - Backend testing
+* Ragad Alhaddi - Navigation bar, account creation/login
+
 # Sprint 2
 
 ## Goals:
@@ -18,10 +25,25 @@
 * Filter feature on homepage
 * Help page
 
+## Roles:
+* Endri Islami - Landing page, portfolio page
+* Sapana Pandey - Searching feature on homepage
+* Nawal Ragih - Firebase and google auth
+* Billy Shuwayhat - Help page, homepage
+* Ragad Alhaddi - User profile, appointment page, clients page
+
 # Sprint 3
 ## Goals:
 * Google maps
 * Google map reviews
 * Favorite and report artist
 * Delete portfolio and profile
-* UI updates
+* UI Redesign
+
+
+## Roles:
+* Endri Islami - 
+* Sapana Pandey - 
+* Nawal Ragih - 
+* Billy Shuwayhat - 
+* Ragad Alhaddi - 
