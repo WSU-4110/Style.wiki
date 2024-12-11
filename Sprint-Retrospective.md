@@ -37,3 +37,4 @@
 * UI updates for pages
 * Google Maps feature was added to show artist locations
 * Reviews were integrated with Google Maps 
+* Password reset
