@@ -39,11 +39,13 @@
 * Favorite and report artist
 * Delete portfolio and profile
 * UI Redesign
+* Password reset
+* Shops
 
 
 ## Roles:
-* Endri Islami - 
-* Sapana Pandey - 
-* Nawal Ragih - 
-* Billy Shuwayhat - 
-* Ragad Alhaddi - 
+* Endri Islami - Password reset
+* Sapana Pandey - Delete portfolio, oogle map and reviews
+* Nawal Ragih - Delete profile
+* Billy Shuwayhat - UI redesign
+* Ragad Alhaddi - Shops, UI redesign
