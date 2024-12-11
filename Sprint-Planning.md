@@ -48,4 +48,4 @@
 * Sapana Pandey - Delete portfolio, oogle map and reviews
 * Nawal Ragih - Delete profile
 * Billy Shuwayhat - UI redesign
-* Ragad Alhaddi - Shops, UI redesign
+* Ragad Alhaddi - Shops, UI redesign, Favorite and report artist
