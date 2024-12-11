@@ -24,10 +24,11 @@
 * Searching feature on homepage
 * Filter feature on homepage
 * Help page
+* Category page
 
 ## Roles:
 * Endri Islami - Landing page, portfolio page
-* Sapana Pandey - Searching feature on homepage
+* Sapana Pandey - Searching feature on homepage, and category page
 * Nawal Ragih - Firebase and google auth
 * Billy Shuwayhat - Help page, homepage
 * Ragad Alhaddi - User profile, appointment page, clients page
@@ -40,8 +41,7 @@
 * Delete portfolio and profile
 * UI Redesign
 * Password reset
-* Shops
-
+* Online Shops
 
 ## Roles:
 * Endri Islami - Password reset
